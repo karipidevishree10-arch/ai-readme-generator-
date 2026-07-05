@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI README Generator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>📄 AI README Generator</h1>
+      <p class="subtitle">Paste your project details. Get a professional README in seconds.</p>
+    </header>
+
+    <main class="main-grid">
+      <section class="form-panel">
+        <form id="readme-form">
+          <label for="projectName">Project Name *</label>
+          <input type="text" id="projectName" placeholder="e.g. Task Tracker API" required />
+
+          <label for="description">Description</label>
+          <textarea id="description" rows="3" placeholder="What does this project do?"></textarea>
+
+          <label for="techStack">Tech Stack</label>
+          <input type="text" id="techStack" placeholder="e.g. Node.js, Express, MongoDB" />
+
+          <label for="features">Key Features</label>
+          <textarea id="features" rows="3" placeholder="List the main features"></textarea>
+
+          <label for="installation">Installation Steps</label>
+          <textarea id="installation" rows="3" placeholder="npm install&#10;npm start"></textarea>
+
+          <label for="usage">Usage Instructions</label>
+          <textarea id="usage" rows="3"
+    placeholder="How to use the project"></textarea>
+
+          <label for="contributing">Contributing Guidelines</label>
+          <textarea id="contributing" rows="3" placeholder="How can others contribute?"></textarea>
+
+          <label for="license">License</label>
+          <input type="text" id="license" placeholder="e.g. MIT, Apache 2.0" />
+
+          <button type="submit">Generate README</button>
+        </form>
+      </section>
+
+      <section class="output-panel">
+        <h2>Generated README</h2>
+        <pre id="readme-output"></pre>
+        <button id="copy-button">Copy to Clipboard</button>
+      </section>    
+      <script src="script.js"></script>
+    </main>
